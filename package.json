@@ -1,0 +1,24 @@
+{
+  "name": "akane",
+  "version": "1.0.0",
+  "description": "Magic Circle Discord Bot",
+  "homepage": "https://github.com/ShiroKitsuneScript/Akane#readme",
+  "bugs": {
+    "url": "https://github.com/ShiroKitsuneScript/Akane/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShiroKitsuneScript/Akane.git"
+  },
+  "license": "ISC",
+  "author": "ShiroKitsuneScript",
+  "type": "commonjs",
+  "main": "src/akane.js",
+  "scripts": {
+    "dev": "nodemon --trace-warnings src/akane.js",
+    "start": "node src/akane.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  }
+}
